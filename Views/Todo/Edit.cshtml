@@ -1,0 +1,22 @@
+@model baibuoi4.Models.Todo
+
+<h2>SỬA CÔNG VIỆC</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        <label>Tên công việc</label>
+        <input asp-for="Title" />
+    </div>
+
+    <div>
+        <label>Hoàn thành</label>
+        <input asp-for="IsDone" type="checkbox" />
+    </div>
+
+    <br />
+
+    <button type="submit">Lưu</button> |
+    <a asp-action="Index">Quay lại</a>
+</form>

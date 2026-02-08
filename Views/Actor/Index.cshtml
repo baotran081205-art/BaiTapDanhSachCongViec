@@ -1,0 +1,23 @@
+@model List<baibuoi4.Models.Actor>
+
+<h2>DANH SÁCH DIỄN VIÊN</h2>
+
+<ul>
+@foreach (var actor in Model)
+{
+    <li>
+        <strong>@actor.Name</strong> - 
+        Chiều cao: @actor.Height cm - 
+        Vai diễn:
+
+        @if (actor.Height >= 160)
+        {
+            <strong>@actor.Role</strong>
+        }
+        else
+        {
+            @actor.Role
+        }
+    </li>
+}
+</ul>

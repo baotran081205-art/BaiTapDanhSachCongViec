@@ -1,0 +1,18 @@
+@model baibuoi4.Models.Todo
+
+<h2>XÓA CÔNG VIỆC</h2>
+
+<p>Bạn có chắc muốn xóa công việc này không?</p>
+
+<div>
+    <b>@Model.Title</b>
+</div>
+
+<br />
+
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit">Xóa</button>
+    |
+    <a asp-action="Index">Hủy</a>
+</form>

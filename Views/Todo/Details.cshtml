@@ -1,0 +1,9 @@
+@model baibuoi4.Models.Todo
+
+<h2>CHI TIẾT CÔNG VIỆC</h2>
+
+<p>Mã: @Model.Id</p>
+<p>Tên: @Model.Title</p>
+<p>Hoàn thành: @(Model.IsDone ? "Đã xong" : "Chưa xong")</p>
+
+<a href="/Todo">Quay lại</a>
